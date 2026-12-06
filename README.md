@@ -14,10 +14,14 @@ Projects 🧪
 
 Coming soon...
 
-A little about me
+A little about me:
+
 🔬 Computational & Physical Chemist
+
 ⚛️ Electronic Structure · Reaction Kinetics · Atomistic Modelling
+
 🔋 Catalysis & Electrocatalysis
+
 🐍 Mostly coding in Python
+
 🌱 Currently exploring ML for atomistic simulations
-💬 Always happy to talk about computational chemistry
